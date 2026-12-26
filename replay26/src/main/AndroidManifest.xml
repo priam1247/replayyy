@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-feature android:glEsVersion="0x00030000" android:required="true" />
+    <application>
+        <activity
+            android:name="app.trosic.ui.replay26.Replay26Activity"
+            android:exported="false"
+            android:label="@string/replay26_label"
+            android:theme="@android:style/Theme.Material.NoActionBar" />
+        <provider
+            android:name="app.trosic.ui.replay26.share.Replay26FileProvider"
+            android:authorities="${applicationId}.replay26"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/replay26_share_paths" />
+        </provider>
+    </application>
+</manifest>
